@@ -1,0 +1,114 @@
+/* ==============================
+   Global Styles
+============================== */
+body {
+  font-family: Arial, sans-serif;
+  line-height: 1.6;
+  margin: 0;
+  padding: 0;
+  background-color: #f2f7fa;
+  color: #333;
+}
+
+/* ==============================
+   Header
+============================== */
+.site-header {
+  background-color: #005f73;
+  color: #fff;
+  text-align: center;
+  padding: 20px;
+}
+
+.site-header h1 {
+  margin: 0;
+  font-size: 2.5rem;
+}
+
+.site-header p {
+  margin-top: 5px;
+  font-size: 1rem;
+}
+
+/* ==============================
+   Navigation
+============================== */
+.navbar {
+  background-color: #0a9396;
+  padding: 10px 0;
+}
+
+.navbar ul {
+  list-style: none;
+  display: flex;
+  justify-content: center;
+  margin: 0;
+  padding: 0;
+}
+
+.navbar li {
+  margin: 0 15px;
+}
+
+.navbar a {
+  color: #fff;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.navbar a:hover {
+  text-decoration: underline;
+}
+
+/* ==============================
+   Main Content - Card Layout
+============================== */
+.card {
+  background-color: #fff;
+  border: 2px solid #94d2bd;
+  margin: 20px auto;
+  padding: 20px;
+  width: 80%;
+  max-width: 800px;
+  border-radius: 8px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+}
+
+.card h2 {
+  margin-top: 0;
+  color: #005f73;
+}
+
+.card p {
+  margin-bottom: 10px;
+}
+
+/* ==============================
+   Buttons
+============================== */
+.btn {
+  display: inline-block;
+  padding: 10px 20px;
+  margin-top: 10px;
+  background-color: #0a9396;
+  color: #fff;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.btn:hover {
+  background-color: #007f82;
+}
+
+/* ==============================
+   Footer
+============================== */
+.site-footer {
+  background-color: #005f73;
+  color: #fff;
+  text-align: center;
+  padding: 15px;
+  margin-top: 30px;
+  font-size: 0.9rem;
+}
